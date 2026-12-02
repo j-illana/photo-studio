@@ -1,0 +1,23 @@
+# Backend - ASP.NET Core
+/backend/bin/
+/backend/obj/
+/backend/Storage/
+*.user
+*.suo
+
+# Frontend - React y Vite
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos de configuración local
+/backend/appsettings.Local.json
+
+# Archivos de macOS
+.DS_Store
